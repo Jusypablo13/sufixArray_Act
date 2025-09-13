@@ -22,13 +22,13 @@ Si ya tienes el ejecutable:
 ```bash
 ./main
 ```
-verás un prompt:
+Verás un prompt:
 ```
 Pon aqui la palabra:
 ```
-ingresa una palabra (por ejemplo, `banana`) y se imprimen los sufijos ordenados con sus índices.
+Ingresa una palabra (por ejemplo, `banana`) y se imprimen los sufijos ordenados con sus índices.
 
-## participantes
+## Participantes
 - José Pablo López Rodríguez - A01638911
 - Bernardo Santiago Marín - A01638915
 
